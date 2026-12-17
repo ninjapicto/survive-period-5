@@ -2,6 +2,12 @@
 body {
   background-color: #1f3b2d;
   color: #f4f1e8;
+  font-family: Verdana, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 24px;
 }
 
 /* The main heading */
@@ -9,7 +15,28 @@ h1 {
   color: #ffd966;
 }
 
-/* The links */
+/* The links, styled as buttons */
 a {
-  color: #8fd3ff;
+  display: inline-block;
+  background-color: #8fd3ff;
+  color: #1f3b2d;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* When the mouse is over a button, or it's selected with the keyboard */
+a:hover,
+a:focus {
+  background-color: #ffd966;
+}
+
+/* Game over endings */
+.disaster {
+  background-color: #4a1518;
+}
+
+/* The true ending */
+.true-ending {
+  background-color: #111111;
 }
