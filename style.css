@@ -1,0 +1,15 @@
+/* The whole page */
+body {
+  background-color: #1f3b2d;
+  color: #f4f1e8;
+}
+
+/* The main heading */
+h1 {
+  color: #ffd966;
+}
+
+/* The links */
+a {
+  color: #8fd3ff;
+}
